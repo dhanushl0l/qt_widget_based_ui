@@ -1,0 +1,107 @@
+version = 8
+
+[[pages]]
+name = "HOME"
+
+[[pages.widget_layout]]
+type = "Container"
+size = "6x4"
+col = 2
+row = 2
+
+[[pages.widget_layout.children]]
+name = "PAGE 1"
+widgets = [
+    { type = "Nav Data Graph", size = "2x2", col = 0, row = 0 },
+    { type = "Fuel Monitor", size = "2x2", col = 0, row = 2 },
+    { type = "Oscilloscope", size = "4x3", col = 2, row = 0 },
+    { type = "GForce", size = "1x1", col = 2, row = 3 },
+    { type = "Speedometer", size = "1x1", col = 3, row = 3 },
+    { type = "Tyres", size = "2x1", col = 4, row = 3 },
+]
+
+[[pages.widget_layout.children]]
+name = "PAGE"
+widgets = [
+    { type = "Web Browser", size = "5x5", col = 0, row = 0 },
+    { type = "CatGif", size = "1x2", col = 5, row = 2 },
+    { type = "Gif", size = "1x2", col = 5, row = 0 },
+]
+
+[[pages.widget_layout]]
+type = "Speedometer"
+size = "2x2"
+col = 0
+row = 4
+
+[[pages.widget_layout]]
+type = "Nav Data"
+size = "2x2"
+col = 0
+row = 2
+
+[[pages.widget_layout]]
+type = "Tyres"
+size = "2x2"
+col = 0
+row = 0
+
+[[pages.widget_layout]]
+type = "Tacho"
+size = "2x2"
+col = 2
+row = 0
+
+[[pages.widget_layout]]
+type = "Lap Timer"
+size = "2x2"
+col = 4
+row = 0
+
+[[pages.widget_layout]]
+type = "Compass"
+size = "2x2"
+col = 6
+row = 0
+
+[[pages]]
+name = "DATA"
+widget_layout = []
+
+[[pages]]
+name = "SETTINGS"
+widget_layout = []
+
+[window]
+maximized = true
+width = 1400
+height = 860
+x = 100
+y = 60
+
+[ui]
+locked = false
+picker_expanded = false
+active_theme = "CATPPUCCIN_RED"
+active_page = 0
+
+[grid]
+cols = 8
+rows = 6
+gap = 8
+pad = 10
+
+[data_source]
+mode = "simulated"
+host = "192.168.1.100"
+port = 5000
+reconnect_interval_ms = 3000
+
+[alerts]
+fog_threshold_pct = 60.0
+g_force_threshold_g = 1.8
+yaw_rate_threshold = 35.0
+
+[telemetry]
+update_interval_ms = 100
+smoothing_factor = 0.18

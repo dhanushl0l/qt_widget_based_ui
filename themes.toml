@@ -1,0 +1,170 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Cornering System — Themes
+#  Edit freely. Colors are hex strings. Lists are RGBA [r, g, b, a] 0–255.
+# ─────────────────────────────────────────────────────────────────────────────
+
+active_theme = "NAVAL DARK"
+
+
+# ── NAVAL DARK ────────────────────────────────────────────────────────────────
+[themes.NAVAL_DARK]
+label           = "NAVAL DARK"
+bg_deep         = "#06080f"
+bg_panel        = "#090c18"
+bg_widget       = "#0b0e1c"
+bg_titlebar     = "#070910"
+bg_cell         = "#0a0c1a"
+border_dim      = "#141828"
+border_mid      = "#1e2440"
+border_accent   = "#2a3a88"
+accent          = "#00c8e0"
+accent_dim      = "#004860"
+accent_glow     = "#00a0c0"
+tab_active_bg   = "#003a4d"
+tab_active_fg   = "#00e8ff"
+tab_inactive_fg = "#2a4a6a"
+text_bright     = "#c8deff"
+text_mid        = "#6888b8"
+text_dim        = "#2a3460"
+text_hint       = "#141e40"
+ok              = "#00c0a0"
+warn            = "#e06030"
+live            = "#00d870"
+needle          = "#ff5040"
+g_bar           = "#00c0ff"
+canvas_dot      = "#181e38"
+ghost_ok_fill   = [0,   200, 180,  46]
+ghost_ok_bord   = [0,   220, 200, 215]
+ghost_no_fill   = [255,  50,  50,  40]
+ghost_no_bord   = [255,  70,  50, 215]
+
+
+# ── ARCTIC WHITE ──────────────────────────────────────────────────────────────
+[themes.ARCTIC_WHITE]
+label           = "ARCTIC WHITE"
+bg_deep         = "#ebf0f5"
+bg_panel        = "#f2f6fa"
+bg_widget       = "#ffffff"
+bg_titlebar     = "#e2e8f0"
+bg_cell         = "#ffffff"
+border_dim      = "#d1d9e6"
+border_mid      = "#b0bccd"
+border_accent   = "#7a90b0"
+accent          = "#007fa3"
+accent_dim      = "#99d6eb"
+accent_glow     = "#0099cc"
+tab_active_bg   = "#cceaf5"
+tab_active_fg   = "#005f7a"
+tab_inactive_fg = "#8494a8"
+text_bright     = "#111827"
+text_mid        = "#475569"
+text_dim        = "#8494a8"
+text_hint       = "#b8c4d4"
+ok              = "#00997a"
+warn            = "#d9531e"
+live            = "#00b359"
+needle          = "#e62e1e"
+g_bar           = "#0088cc"
+canvas_dot      = "#cbd5e1"
+ghost_ok_fill   = [0,   160, 140,  40]
+ghost_ok_bord   = [0,   180, 160, 200]
+ghost_no_fill   = [220,  40,  40,  40]
+ghost_no_bord   = [220,  40,  40, 200]
+
+
+# ── CATPPUCCIN RED ────────────────────────────────────────────────────────────
+[themes.CATPPUCCIN_RED]
+label           = "CATPPUCCIN RED"
+bg_deep         = "#11111b"
+bg_panel        = "#181825"
+bg_widget       = "#1e1e2e"
+bg_titlebar     = "#11111b"
+bg_cell         = "#181825"
+border_dim      = "#313244"
+border_mid      = "#45475a"
+border_accent   = "#eba0ac"
+accent          = "#f38ba8"
+accent_dim      = "#5e3241"
+accent_glow     = "#f38ba8"
+tab_active_bg   = "#3d1f2a"
+tab_active_fg   = "#f38ba8"
+tab_inactive_fg = "#585b70"
+text_bright     = "#cdd6f4"
+text_mid        = "#a6adc8"
+text_dim        = "#7f849c"
+text_hint       = "#585b70"
+ok              = "#a6e3a1"
+warn            = "#fab387"
+live            = "#a6e3a1"
+needle          = "#f38ba8"
+g_bar           = "#f38ba8"
+canvas_dot      = "#313244"
+ghost_ok_fill   = [166, 227, 161,  40]
+ghost_ok_bord   = [166, 227, 161, 200]
+ghost_no_fill   = [243, 139, 168,  40]
+ghost_no_bord   = [243, 139, 168, 200]
+
+
+# ── PHOSPHOR ──────────────────────────────────────────────────────────────────
+# Old-school green phosphor CRT monitor — pure terminal energy.
+[themes.PHOSPHOR]
+label           = "PHOSPHOR"
+bg_deep         = "#000000"
+bg_panel        = "#020802"
+bg_widget       = "#041004"
+bg_titlebar     = "#000000"
+bg_cell         = "#030d03"
+border_dim      = "#0a1e0a"
+border_mid      = "#124012"
+border_accent   = "#1a6e1a"
+accent          = "#39ff14"
+accent_dim      = "#0f4005"
+accent_glow     = "#25cc00"
+tab_active_bg   = "#082808"
+tab_active_fg   = "#39ff14"
+tab_inactive_fg = "#1a5c1a"
+text_bright     = "#c8ffc8"
+text_mid        = "#39ff14"
+text_dim        = "#1a6e1a"
+text_hint       = "#0a2e0a"
+ok              = "#39ff14"
+warn            = "#ffaa00"
+live            = "#39ff14"
+needle          = "#ff2200"
+g_bar           = "#39ff14"
+canvas_dot      = "#071407"
+ghost_ok_fill   = [57,  255,  20,  40]
+ghost_ok_bord   = [57,  255,  20, 200]
+ghost_no_fill   = [255,  34,   0,  40]
+ghost_no_bord   = [255,  34,   0, 200]
+
+[themes.PANDA]
+label           = "PANDA FRESH"
+bg_deep         = "#e5e5e5"  # Subtle light gray for the absolute background
+bg_panel        = "#f4f4f5"  # Slightly brighter panel backdrop
+bg_widget       = "#ffffff"  # Crisp, pure white for the active widgets
+bg_titlebar     = "#ffffff"  # Seamless white top
+bg_cell         = "#fafafa"  # Off-white for data cells
+border_dim      = "#d4d4d8"  # Soft gray for subtle dividers
+border_mid      = "#a1a1aa"  # Mid-gray for structure
+border_accent   = "#000000"  # Stark black for active borders
+accent          = "#000000"  # Pitch black as the primary accent color
+accent_dim      = "#52525b"  # Muted charcoal
+accent_glow     = "#3f3f46"  # Dark gray glow
+tab_active_bg   = "#000000"  # Black background for the active tab
+tab_active_fg   = "#ffffff"  # Pure white text on the active tab
+tab_inactive_fg = "#71717a"  # Gray text for inactive tabs
+text_bright     = "#000000"  # Pitch black for primary readouts (maximum contrast)
+text_mid        = "#27272a"  # Dark charcoal for secondary text
+text_dim        = "#52525b"  # Medium gray for tertiary text
+text_hint       = "#a1a1aa"  # Light gray for hints/placeholders
+ok              = "#10b981"  # Emerald green for "good" statuses
+warn            = "#f59e0b"  # Golden amber for warnings
+live            = "#e11d48"  # Infrared red for the "LIVE" indicator
+needle          = "#e11d48"  # Infrared red for speedometer/dials
+g_bar           = "#000000"  # Pitch black for the G-force fill bar
+canvas_dot      = "#d4d4d8"  # Light gray background grid dots
+ghost_ok_fill   = [0,    0,   0,  25]  # Transparent black for drag-and-drop
+ghost_ok_bord   = [0,    0,   0, 200]
+ghost_no_fill   = [225, 29,  72,  40]  # Transparent red for invalid drops
+ghost_no_bord   = [225, 29,  72, 200]
